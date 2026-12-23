@@ -47,6 +47,10 @@ A Flask web app that takes a CT slice and returns a segmentation mask, a classif
 
 The exercises and small tools I built while learning: automation scripts (workout log parsing, ISS pass alerts, a scraper), a password manager with an encrypted local store, a coffee machine state machine, and a set of small games.
 
+### Landing pages · صفحات هبوط
+
+Two Arabic landing pages I built as portfolio samples: one for a charcoal grill restaurant in Maadi ([matam-el-aseel.pages.dev](https://matam-el-aseel.pages.dev)) and one for a dental clinic in Fifth Settlement ([smile-point-clinic.pages.dev](https://smile-point-clinic.pages.dev)). Static HTML, CSS and a little JavaScript, deployed on Cloudflare Pages.
+
 ### Nour Perfume · متجر عطور نور · client work
 
 An online perfume store I built for a client in Cairo: FastAPI and SQLite backend, Arabic RTL storefront, an admin panel for products, sections, orders and monthly profit, and WhatsApp order alerts. Demo storefront: [nour-perfume-5rx.pages.dev](https://nour-perfume-5rx.pages.dev) (display only, no checkout).
