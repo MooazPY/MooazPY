@@ -2,7 +2,7 @@
 
 # Mooaz Rafaat · معاذ رأفت
 
-**Entry-Level DevOps Engineer** · Cairo, Egypt
+**Entry-Level DevOps Engineer** · Cairo, Egypt<br/>
 Computer Science graduate, 2026
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mooazraafat-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mooazraafat/)
