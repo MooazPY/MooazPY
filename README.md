@@ -14,7 +14,7 @@ Computer Science graduate, 2026
 
 ## About
 
-I'm a 2026 Computer Science graduate from Cairo, looking for an entry-level DevOps or IT operations role. Most of what I know comes from running things myself: a Linux server I set up and keep alive, a Discord bot that serves real communities, and small services I package with Docker.
+I'm a 2026 Computer Science graduate from Cairo, looking for an entry-level DevOps or IT operations role. Most of what I know comes from running things myself: a Linux server I set up and administered, a Discord bot that served real communities, and small services I package with Docker.
 
 | Area | What I actually use |
 | :--- | :--- |
@@ -22,7 +22,7 @@ I'm a 2026 Computer Science graduate from Cairo, looking for an entry-level DevO
 | Containers | Docker and Docker Compose for single-host deployments |
 | Python | Flask, discord.py, aiohttp, pytest, requests |
 | Data | SQLite (including WAL mode), Firebase Firestore |
-| Cloud | AWS EC2, one instance I administer myself |
+| Cloud | AWS EC2: set up and administered a Rocky Linux instance |
 | Networking | Fundamentals: subnets, DNS, routing, packet-level troubleshooting |
 | Kubernetes | Course lab only: a kubeadm cluster (1 control plane, 2 workers) where I practise Pods, Deployments and Ingress |
 | Tools | Git, GitHub, Bash |
@@ -33,7 +33,7 @@ I'm a 2026 Computer Science graduate from Cairo, looking for an entry-level DevO
 
 ### [Haris Pro · حارس](https://github.com/MooazPY/haris-bot) · Arabic moderation bot for Discord
 
-A moderation bot for Arabic-speaking Discord servers, running on my own server.
+A moderation bot for Arabic-speaking Discord servers. It ran on my own server.
 - Arabic text normalisation that handles the usual evasions: zero-width characters, diacritics, tatweel, letter variants, repeated characters, Arabizi digits
 - Warnings, mutes, word filters, anti-raid lockdown and scam link detection
 - Optional Hugging Face classifier for Arabic toxicity, with a local dictionary fallback when the API is down
